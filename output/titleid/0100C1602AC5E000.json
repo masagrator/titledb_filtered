@@ -1,11 +1,11 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140882/81ade124368a3e46f71ca8d1111bec3fc7ec0bdd3eaab23a4d19e9682eb45e5f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3f8a42d791bb49a8ab2de8edd62454da_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/81ade124368a3e46f71ca8d1111bec3fc7ec0bdd3eaab23a4d19e9682eb45e5f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a527a3c6881f545862c16169c29dcb147abd70a616487f581c096ec2228fd6a9.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140882/834519829081775a03ca957308839a71b629f24ffb7c38405300a88604d89472.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140882/66da4bc261c894a1e2a7a9f61914f2c3d1ad95660cded6a3debd75de1b7250e5.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140882/dee9fcbb88d83912d42c6c3df3a4645fd996cfa1b7831abd9fedb8f3b33ccd13.jpg"
+		"https://img-eshop.cdn.nintendo.net/i/834519829081775a03ca957308839a71b629f24ffb7c38405300a88604d89472.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66da4bc261c894a1e2a7a9f61914f2c3d1ad95660cded6a3debd75de1b7250e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dee9fcbb88d83912d42c6c3df3a4645fd996cfa1b7831abd9fedb8f3b33ccd13.jpg"
 	],
 	"releaseDate": 20261126,
 	"size": "72 MiB"

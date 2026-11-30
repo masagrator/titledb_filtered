@@ -1,14 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000099330/565b12cb68146bb30d5bdc6adf7d7d06d8b3c5eb9ee849e94499dab0cbbd6648.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b3d42df4dce04457b7fe7ffda384a34b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/565b12cb68146bb30d5bdc6adf7d7d06d8b3c5eb9ee849e94499dab0cbbd6648.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dd4812afa8a194bafd612cbb705d7f2ab7b186dd3a31407d04c0e257d18a1b8f.jpg",
 	"publisher": "Lunaria Games",
 	"screenshots": [
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/993f3ae05d5a9bd46147b4e97390dfdde456ad61a5b3e497397c8d2f618a4b7c.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/2b1abdba7f9e47759e84902df1f3d14fd0f082cb4225c89460abd78e84fe8994.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/60c07d5bf7a59095a5709cfa9c2670a8696d3787b4eda220e5b291ace661685e.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/c321d4d2685d9c4187586abe65cda891cf966eda20e23fb1dc1814b1fea81637.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/07d3d5f95a7b560c1074b89ec08edae88383c69b20f88bf5ae156a431e70f9ca.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/2f1756c03a113383d9798b446bebb12d02ff1295164d1a41ff21d27ffc28a129.jpg"
+		"https://img-eshop.cdn.nintendo.net/i/993f3ae05d5a9bd46147b4e97390dfdde456ad61a5b3e497397c8d2f618a4b7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2b1abdba7f9e47759e84902df1f3d14fd0f082cb4225c89460abd78e84fe8994.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/60c07d5bf7a59095a5709cfa9c2670a8696d3787b4eda220e5b291ace661685e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c321d4d2685d9c4187586abe65cda891cf966eda20e23fb1dc1814b1fea81637.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/07d3d5f95a7b560c1074b89ec08edae88383c69b20f88bf5ae156a431e70f9ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f1756c03a113383d9798b446bebb12d02ff1295164d1a41ff21d27ffc28a129.jpg"
 	],
 	"releaseDate": 20261126,
 	"size": "691 MiB"

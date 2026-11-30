@@ -1,14 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137616/833bf1cd30868d2112139b1d09d80689b369dca71adcb406b7060f34802c62e2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0cd1249393984919acc6b91174232959_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/833bf1cd30868d2112139b1d09d80689b369dca71adcb406b7060f34802c62e2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3ae5770fe069746309104cae291d18c458c07d0adfb30a2a986af03071b814bf.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/2234b4c452e6a412fa90f822b670be913f7c35ac98b94c2c3d74ffa55093e18f.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/74902336a5a56b3b0314b64f338b7280a86405d389bd30154a3b0588e5d2bcab.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/6fe11571af503f520865e2988a78f19f07982bfa01a7dd63a7c3958aed0b3700.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/4619d532730ba26fc7c9471ad61d9fb18d4b20c5cec344834c950808a56bb1ae.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/202b72355af6cba3875f03b279e23e9134fda412d16e9469748b059a45b6b937.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/e0c34bd7f02158a4c40ca1e378c4eb51c1e15708caf627822ca9fb2e3e68b505.jpg"
+		"https://img-eshop.cdn.nintendo.net/i/2234b4c452e6a412fa90f822b670be913f7c35ac98b94c2c3d74ffa55093e18f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74902336a5a56b3b0314b64f338b7280a86405d389bd30154a3b0588e5d2bcab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fe11571af503f520865e2988a78f19f07982bfa01a7dd63a7c3958aed0b3700.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4619d532730ba26fc7c9471ad61d9fb18d4b20c5cec344834c950808a56bb1ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/202b72355af6cba3875f03b279e23e9134fda412d16e9469748b059a45b6b937.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0c34bd7f02158a4c40ca1e378c4eb51c1e15708caf627822ca9fb2e3e68b505.jpg"
 	],
 	"releaseDate": 20261210,
 	"size": "912 MiB"
