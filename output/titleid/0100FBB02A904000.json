@@ -1,11 +1,11 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139364/3820f241c15c90d3ae7a3a8e74430be67fd8633d4491c66ec1b6fe64ce5aed4a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3f7a0cb0fcb640b5a55882c7fc456304_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3820f241c15c90d3ae7a3a8e74430be67fd8633d4491c66ec1b6fe64ce5aed4a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1459df6a9ae3d2adcadc9e3908f0cbaeeeb3a742a4371170f81655d0ccc278ca.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139364/40a669c7f0315823f99be062309d670090ab672585ada1ff7ff417f1512ceb2e.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139364/bc85799bb76d00d89db25e60e71573ad2c877be48a650b217e34003b72c3271e.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139364/b1bcdaff4daa86ca856a429fff2d88b0b36f5ebd3934c6f687faca5cd39502d0.jpg"
+		"https://img-eshop.cdn.nintendo.net/i/40a669c7f0315823f99be062309d670090ab672585ada1ff7ff417f1512ceb2e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc85799bb76d00d89db25e60e71573ad2c877be48a650b217e34003b72c3271e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1bcdaff4daa86ca856a429fff2d88b0b36f5ebd3934c6f687faca5cd39502d0.jpg"
 	],
 	"releaseDate": 20261203,
 	"size": "243 MiB"
