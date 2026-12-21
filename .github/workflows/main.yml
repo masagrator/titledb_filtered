@@ -65,7 +65,7 @@ jobs:
       # 5. Run your Python script
       - name: Run Python script
         run: |
-          pip install requests
+          pip install requests zstandard
           python -u script.py
 
       # 6. Commit and push the files from the "output" folder
