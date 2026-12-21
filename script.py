@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 import requests
 import sys
+import zstandard as zstd
 
 files = [
     "US.en",
@@ -74,6 +75,23 @@ files = [
 ]
 
 REGIONS = ["MY", "SG", "TH", "TW"]
+
+
+def load_titledb_json(region_file: str):
+    """Load a TitleDB region file in either legacy JSON or Zstandard format."""
+    compressed_path = Path("titledb") / f"{region_file}.json.zst"
+    plain_path = Path("titledb") / f"{region_file}.json"
+
+    if compressed_path.is_file():
+        with zstd.open(compressed_path, "rt", encoding="UTF-8") as f:
+            return json.load(f)
+    if plain_path.is_file():
+        with plain_path.open("r", encoding="UTF-8") as f:
+            return json.load(f)
+
+    raise FileNotFoundError(
+        f"TitleDB file not found: expected {compressed_path} or {plain_path}"
+    )
 
 # titledb sometimes has entries with "id": null (mostly new/upcoming games).
 # eshopScrapper keeps raw eShop pages named by nsuId, so we can recover the titleid from them.
@@ -150,9 +168,7 @@ NS2UIDs = []
 
 for x in range(len(files)):
 
-    file = open("titledb/%s.json" % files[x], "r", encoding="UTF-8")
-    DUMP = json.load(file)
-    file.close()
+    DUMP = load_titledb_json(files[x])
 
     keys = list(DUMP.keys())
 
