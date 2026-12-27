@@ -1,14 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141962/c2c08277c9bcfb5b4305b303f77d02d215f8d349f148786f1c308a87344ee3df.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141962/af69103d15dc05cc025cc366ebe0e20033fbc717355e74dc20765cf1a7cb96ee",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c2c08277c9bcfb5b4305b303f77d02d215f8d349f148786f1c308a87344ee3df.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/baa735454d6b4ffaa1069447a1bf62ba06dd78cb258e85c3febf6d07af87fe83.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/572aef19a63d0b244155acddfef61c339e0e9b51b52dc44ea5a1e49df8a65e87.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/c1ef54cf3edf9d9ac65a4d62e1174a35938ea1c40c26ca84468def4eab1873b7.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/573cca2625d9f15216a3110e2201517dac4ca9fe86ed96d37852c598d3800d9f.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/bc3c18519185aa5dd74b993a02f2ae4c12032938855b635f9150651c5990fb09.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/06f995093aeab09f74b15964a40b0ceebd8f15cab1ae304a023897451b95f073.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/4bc83ac44e3cb541fe9d6fb7cdec7d98f55560d9602a5cbc262646d40e46639d.jpg"
+		"https://img-eshop.cdn.nintendo.net/i/572aef19a63d0b244155acddfef61c339e0e9b51b52dc44ea5a1e49df8a65e87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c1ef54cf3edf9d9ac65a4d62e1174a35938ea1c40c26ca84468def4eab1873b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/573cca2625d9f15216a3110e2201517dac4ca9fe86ed96d37852c598d3800d9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc3c18519185aa5dd74b993a02f2ae4c12032938855b635f9150651c5990fb09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06f995093aeab09f74b15964a40b0ceebd8f15cab1ae304a023897451b95f073.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bc83ac44e3cb541fe9d6fb7cdec7d98f55560d9602a5cbc262646d40e46639d.jpg"
 	],
 	"releaseDate": 20261210,
 	"size": "180 MiB"

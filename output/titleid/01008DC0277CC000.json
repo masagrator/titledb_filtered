@@ -1,11 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000120777/fff9a9358316991e6b6a13be49d8e182129b0ef4b3142f4be2d407e4453a6d97.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000120777/1acc7aab786bea41c3405e277f7796ea55fab03a77faf5ba18fb1d08f0f35230",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e7574057ed58fdf170ee0fcf01a376442b570cd94fa4addfa0546262593dc194.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0c0420e48671b89a926c4d5520d01fd6076b15c618da2208ba4919622e9de4e6.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120777/275f66fcb64bfcf3f81896503fd601a82c56eae9a7fb42cd50728b0d39eae3fa.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120777/cb3d6b43df7fac57a4f2b6e89dcfb4f8f53502f8b6dbbd7ff4fe54456b952de7.jpg",
-		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120777/cb77afc823acfec22708c208e3b559286d2bdd867933df9bcc22ab393e011144.jpg"
+		"https://img-eshop.cdn.nintendo.net/i/5de527561e6d6b739707b27d9ce030d00e375c9ea24f558856a7b2cf32129d00.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f39e27781fccec95d18b8050d520411586275ded533db530aeabbb6b579fae6f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5c98ca8c480329d00d51e1490774ab50a3688c92c2e0f2df66f3eb52e87ee94.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b642904fa7296aa6e6bc05fa4502ccdcf9fcc79fedf6af76ffb584eca0c516b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8f25a85f12c63c31f6ad748262f6ab8a5caa339fb2c3c003f3d306abf435635.jpg"
 	],
 	"releaseDate": 20261001,
 	"size": "318 MiB"

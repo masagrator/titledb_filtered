@@ -1,8 +1,15 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw97c5eb67/products/D70010000104545/heroBanner/7cbd61aa49234dd9bdb5851e962ab3a49b7f3e83efe380d6b63647ceabc70ae2.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwa0526d87/products/D70010000104545/squareHeroBanner/41a7490a0ca96ecc773f14abc17fbf05a264736acbabf68cb3a5dc02103a12cc.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7cbd61aa49234dd9bdb5851e962ab3a49b7f3e83efe380d6b63647ceabc70ae2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9f0dafd14e698542e1d86c84869cc4d978c7f1fba4d0c57e6b4dfbbb1c4c891c.jpg",
 	"publisher": "\u30b9\u30d1\u30a4\u30af\u30fb\u30c1\u30e5\u30f3\u30bd\u30d5\u30c8",
-	"screenshots": [],
-	"releaseDate": 0,
+	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/60e59379923e96b856a028125eaf91e0e2d95d2d27aac28237d49b14685377b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/979a6b4e82cd5c2fdd4088310bd60c62476d035b56eea921925d2e9b0ac7b52c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d90d6fae1c09abbaa08676c14407992dafe5ab280b210e4746ed28df49e5bb6c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42919b94d2ab2f202d034b6d481e181911ed00d4927a7f551941e1af55c3577a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97afc2448cca47a587115c1ff6653c2283057ec586416d8ae80974646fa337e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5894254d5eefb46280e165b348f2b6a4d3189f9236f8d7a91a3ecd3974c5f2f2.jpg"
+	],
+	"releaseDate": 20270114,
 	"size": "Unknown"
 }
